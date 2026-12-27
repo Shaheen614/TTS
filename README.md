@@ -8,18 +8,11 @@ Features: create, view, edit and delete tickets; search by title; filter by stat
     dotnet run --urls http://localhost:5000
 
 ## Run the web app (second terminal)
-Needs Node.js and the Angular CLI (`npm install -g @angular/cli`).
-Do this once, from the project root, to add Angular's standard files around the source here:
-
-    mv web web-src
-    ng new web --defaults --skip-git
-    cp -r web-src/. web/
-    rm -r web-src web/src/app/app.spec.ts
-
-Then:
+Needs Node.js.
 
     cd web
-    ng serve --proxy-config proxy.conf.json
+    npm install
+    npm start -- --proxy-config proxy.conf.json
 
 Open http://localhost:4200.
 
