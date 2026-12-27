@@ -1,0 +1,10 @@
+:root { color-scheme: light dark; font-family: "Segoe UI", system-ui, sans-serif; }
+body { max-width: 46rem; margin: 0 auto; padding: 1rem; }
+header, .bar { display: flex; gap: 1rem; justify-content: space-between; margin-bottom: 1rem; }
+input, select, textarea, button { font: inherit; padding: .5rem; }
+.bar input { flex: 1; }
+.row { display: grid; padding: .75rem 1rem; border-left: .4rem solid #6b7c93; border-bottom: 1px solid #8884; color: inherit; text-decoration: none; }
+.row.High { border-left-color: #c2352b; }
+.row.Medium { border-left-color: #c98a00; }
+form, label { display: grid; gap: .4rem; }
+form { gap: 1rem; }
